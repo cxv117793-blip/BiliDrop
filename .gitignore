@@ -1,0 +1,24 @@
+# 本地工作记录、测试截图与临时产物
+.planning/
+
+# 用户下载内容
+downloads/*
+!downloads/.gitkeep
+*.part
+
+# Python / 构建缓存
+__pycache__/
+*.py[cod]
+.venv/
+build-venv/
+build/
+dist/
+*.spec
+
+# Node / 编辑器 / 系统文件
+node_modules/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
