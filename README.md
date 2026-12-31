@@ -2,6 +2,8 @@
 
 把 B 站链接变成一支保存在本机的 MP4。默认入口是单文件 **`BiliDrop.exe`**：双击即用，**不需要安装 Python**；内置本地网页工作台、原创电视小人图标、Web 资源与 yt-dlp 下载内核。
 
+**下载最新版：** [GitHub Releases · BiliDrop](https://github.com/cxv117793-blip/BiliDrop/releases/latest)
+
 > 仅用于个人学习与已获授权的内容。程序不绕过 DRM、付费墙或平台访问限制。
 
 ![BiliDrop 应用图标](assets/bilidrop-icon.png)
@@ -10,7 +12,7 @@
 
 ## 直接使用（Windows）
 
-1. 双击 [BiliDrop.exe](BiliDrop.exe)（或 [启动下载器.bat](启动下载器.bat)，它会优先启动 exe）。程序会启动只监听 `127.0.0.1` 的本地服务，并优先用 **Edge 应用窗口**打开界面；没有 Edge 时退回系统默认浏览器。
+1. 从 [GitHub Releases](https://github.com/cxv117793-blip/BiliDrop/releases/latest) 下载 `BiliDrop.exe`（也可以直接运行仓库里的 [BiliDrop.exe](BiliDrop.exe)，或双击 [启动下载器.bat](启动下载器.bat)）。程序会启动只监听 `127.0.0.1` 的本地服务，并优先用 **Edge 应用窗口**打开界面；没有 Edge 时退回系统默认浏览器。
 2. 把 B 站链接粘贴到「视频链接」输入框，也可以粘贴整段分享文案、`b23.tv` 短链、`BV号` 或 `av号`。输入合法链接后，右侧「视频预览」会自动显示封面、标题、UP 主和时长。
 3. 「保存到」默认是 **exe 同级目录的 `downloads` 文件夹**，可手动修改或点「选择文件夹」。如果 exe 放在不可写目录（例如 `Program Files`），会自动改用 `用户目录\Downloads\BiliDrop`。
 4. 点击「开始下载」。页面会自动滚到「下载动态」，显示百分比、速度、剩余时间和已接收大小。
