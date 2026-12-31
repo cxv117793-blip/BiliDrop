@@ -6,6 +6,10 @@ downloads/*
 !downloads/.gitkeep
 *.part
 
+# 登录凭据（绝不提交）
+cookies.txt
+*.cookies.txt
+
 # Python / 构建缓存
 __pycache__/
 *.py[cod]
